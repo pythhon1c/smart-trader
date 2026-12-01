@@ -2,11 +2,11 @@
 
 # Smart Trader: trading tools for Steam
 
-Smart Trader is a free browser extension that adds trading tools to Steam's own web pages, for your own account and your own items. It sums up trade offers and the trade window, prices your items from the sources you choose, groups equal items into stacks, helps you sell on the Steam Community Market, adds details to your trade history, works with trading cards, badges and gems, has tools of its own for CS2, TF2 and Dota 2 items, and can warn you about phishing and scam attempts. Everything runs on Steam's pages with your own Steam session. Built and tested by professional traders.
+Smart Trader is a free browser extension that adds trading tools to Steam's own web pages, for your own account and your own items. It sums up trade offers and the trade window, prices your items from the sources you choose, groups equal items into stacks, helps you sell on the Steam Community Market, adds details to your trade history, works with trading cards, badges and gems, has tools of its own for CS2, TF2 and Dota 2 items, and can warn you about phishing and scam attempts. Everything runs on Steam's pages with your own Steam session.
 
 ### **[Install Smart Trader from the Chrome Web Store](https://chromewebstore.google.com/detail/smart-trader-trading-tool/cikfmbllbfiplfpllhbomapngmcedglo)**
 
-For Google Chrome 116 or newer. The Chrome Web Store keeps the extension up to date. This page describes the version in the store, 1.24.0. What changed in each store version: [history of changes](CHANGELOG.en.md).
+For Google Chrome 116 or newer. The Chrome Web Store keeps the extension up to date. This page describes the version in the store, 1.24.21. What changed in each store version: [history of changes](CHANGELOG.en.md).
 
 **First start.** After installation Smart Trader shows its data notice and License Agreement. Nothing runs on Steam's pages until you press "I agree to the License Agreement and the data notice". The settings open from the "Smart Trader" button in Steam's header, and every feature has its own switch there.
 
@@ -35,25 +35,32 @@ For Google Chrome 116 or newer. The Chrome Web Store keeps the extension up to d
 - **Prices beside the inventory:** a list with every item's count, unit price and total, sorted as you like, with the sums. Someone else's inventory is priced only after you press "Price this inventory".
 - **Rows per inventory page:** from Steam's 5×5 up to 5×200 items on one page, loaded step by step within Steam's limits, with the wait shown.
 - **Big inventories:** the whole inventory loads at Steam's pace, and clicks and page turns stay fast on tens of thousands of items. Optionally, a big inventory loads in minutes through an external inventory service with your own key (off by default; the cost is shown before the first call, and a daily cap protects your balance).
-- **Select several items:** click, Ctrl + click, Shift + click or drag a box. "Select items to sell" turns on a mode where a plain click selects, with a check mark on every selected tile.
+- **Select several items:** click, Ctrl + click, Shift + click or drag a box; the selection is kept across inventory pages. "Select" turns on a mode where a plain click selects, with a check mark on every selected tile, and "Select all on this page" takes what the page shows.
 - **Trade locks on the tiles** of every game: the hold left ("⏳4d"), not tradable, or under Steam's trade protection.
 - **Originality check:** a green ✓ on genuine TF2 keys, Tour of Duty Tickets, Gems and Sacks of Gems, so a look-alike from another game or a renamed item stands out. You can add items of your own.
 - **Renamed items:** an "R" mark on renamed items and, if you wish, the original name everywhere ("Show the original name of renamed items everywhere").
 - **Prices on all marketplaces in the item card** (off by default): a click on an item shows its prices from every source you use, with what you would receive after fees.
 - The order of the stacks (Steam's order, by count, by price or by name), a reload button and the game the inventory opens on.
+- **Filters and order:** "Has a buy order" and "Sold in the last" 7 / 30 days (off by default); the order by price, count, name or gems over every page; with many games, compact game tabs with each game's icon and item count.
+- **"In trade" label** on your own items that already sit in an active trade offer, and **"Notify me when it becomes tradable"** in an item's card.
+- **"Merge split stacks"** puts the copies of one item kept in several stacks into one, after you confirm.
 
 ## Selling and the Steam Market
 
 - **Selling buttons** in your inventory: "Sell everything", "Sell spare copies", "Sell selected", "Sell all trading cards", "Sell all cases" and "Sell on Steam's page".
 - **"Review first"** shows every price, what you receive, how many of each item to sell and the sums before anything is listed. "Sell as prices come in" lists each item as soon as its price is read, after a warning.
-- **Quick sell** in the item card: buttons with the lowest listing, one step under it, the highest buy order or your own price.
-- **Your limits:** minimum and maximum prices per kind of item, and a warning in Steam's sell dialog when a price is far under the current lowest one.
+- **Quick sell** in the item card: buttons with the lowest listing, one step under it, the highest buy order or your own price. "Undo" takes a quick sale back while its listing waits for your confirmation.
+- **Safeguards you choose** (all off by default, under "Advanced settings"): minimum and maximum prices per kind of item, "Check whether my own listings of the same item are already the cheapest" and "Protect from selling" in the Price editor. Steam's own sell dialog is left as it is: a box beside it shows the price to type.
 - An item whose listing still waits for your confirmation in the Steam Mobile app or by e-mail is never listed again.
-- **Within Steam's limits:** listings and removals go no faster than your delay (2 to 3 seconds by default); at about 250 listings awaiting your confirmation a sale or a relist pauses with Continue and Stop; listings that would go over Steam's wallet limit are left out. The summary at the end says why each item was left out, with a link to the setting that stopped it.
-- **My listings:** search, sort, remove, "Remove all", "Relist selected", "Relist overpriced" and a price check of every listing.
-- **Order book** on an item's market page: any of the market's currencies (converted by Steam), "Seller gets" after the fees for each listing, "You get" for each buy order, the step from the price before, more rows or the whole book.
-- **Fear & Greed index** beside the listings of items with enough data: a gauge, a 30-day line and its six components. It is worked out on your computer and is only an indicator: nothing is bought or sold because of it.
-- **Classic market pages** instead of Steam's new layout where Steam still serves them (the market's home, the search, an item's page).
+- **Within Steam's limits:** listings, removals and price changes go no faster than your delay (at least 2 seconds); at about 250 listings awaiting your confirmation a sale or a relist pauses with Continue and Stop; listings that would go over Steam's wallet limit are left out. The summary at the end says why each item was left out, with a link to the setting that stopped it.
+- **My listings** on Steam's market pages is Smart Trader's own list (Steam's market has only its new layout now): your listings with those awaiting confirmation and on hold, search, sort, ticks, "Stacks", the sums of what buyers pay and what you get. "Steam's page" goes back to Steam's own list. Lists of the same kind show your buy orders and your market history.
+- **Remove, change a price, relist:** remove one listing, the selected ones or all; "Change price…", and on a stack of identical listings "Change price ×N…" for all of them at once; "Relist selected" and "Relist overpriced". Before a relist the same review window opens as for a sale (the price now ➤ the new price, what you receive, a field for your own price), and nothing is removed or listed before "Relist". Listings go one at a time at the market's pace, with a progress panel and "Stop"; "Check prices" changes nothing on the market. A relist cut short by a closed page is shown on the next page.
+- **Market confirmations:** the listings that wait for your confirmation in the Steam Mobile app, against Steam's limit of 250; cancel the ones you choose, and their items stay in your inventory. Smart Trader never confirms anything and never reads your authenticator's data.
+- **Each kind of change has its own setting** (Selling & market → Advanced settings); changing a price in place and cancelling buy orders are off by default, and automatic relisting stays off on Steam's market pages.
+- **An item's market page:** Smart Trader's panel with the order book in any of the market's currencies ("Seller gets" after the fees, "You get" for each buy order), your own listings of the item, the listings with "Stacks", and the trading cards' links. The panel stands at the top of the page for every game (CS2, TF2, Dota 2, Steam items and the others), and its × hides it until the next item page. In Steam's own block of your listings on that page, identical listings fold into one row ("×8", "Show all 8"), each with Steam's own "Modify" button when shown again; nothing of Smart Trader's appears inside Steam's "Modify" window.
+- **Fear & Greed index** in that panel, for items with enough data: a gauge, a 30-day line and its components. It is worked out on your computer and is only an indicator: nothing is bought or sold because of it.
+- **Market Classic:** a page with the most popular items of each game; the market's home with a compact game bar and your counts.
+- **Progress panels** of long runs (selling, relisting, gems, booster packs, merging stacks, crafting badges, loading prices): a bar that follows the work, a counter "done · left · skipped · failed" and "Details" with every item's state and the reason it was skipped or failed.
 - Every bulk or irreversible action asks for confirmation first.
 
 ## Trade offers and trades
@@ -65,6 +72,7 @@ For Google Chrome 116 or newer. The Chrome Web Store keeps the extension up to d
 - **Selected trades:** tick offers to add them up in a panel: your items and the partner's, and what you give and get in each one.
 - **Load more** next to Steam's "View More" adds the next part of the list to the page, and "Decline All Active..." asks before it declines.
 - **Trade window tools:** add N items, keys, metal, tickets or gems, "Take all", add by ID or the recent items, and "Quick Offer". Only the draft changes: you send the offer yourself.
+- **"Pay exactly":** type a sum in keys and refined metal and that side gets exactly it; a sum in ref that is not a whole number of Scrap is rounded to the nearest Scrap, and nothing goes into the offer until you choose. "Take items with one click (instead of a double click)" is a setting, off by default, and the item picker has an order of its own (by count, price, name, float or trade hold).
 - **Trade window summary** below the item picker: the tiles first (7 a row by default, foldable), then the list with prices, a copy button and your choice of order. A click on a row shows that item in the inventory above.
 - **"In trade" marks** on your items that already sit in another active offer, and the add tools pass them over.
 - When Steam does not allow trade-protected items and other items in one offer, a note at the tile says why, and the add tools leave such items out and say how many.
@@ -84,6 +92,7 @@ For Google Chrome 116 or newer. The Chrome Web Store keeps the extension up to d
 ## Prices and price providers
 
 - **Price presets:** several price sources at once, in order. The source higher in the list prices an item first, the next ones what it has no price of. Preset 1 is the default; you can make presets of your own, each with its own order, or use one main source.
+- **Price editor** (Tools in the settings menu): your own price for one exact item or for every item of a name; it replaces the market price in every price and sum Smart Trader shows and, while "Use my own prices from the Price editor" is on, it is your selling price too.
 - **KEYS.LAND cash prices** of TF2 keys, Tour of Duty Tickets and gems: on from the start and used with any preset. A switch in the settings turns them off.
 - **Market prices** as the market price, as cash after the cash-out fee or as the Steam balance you would receive.
 - **Show prices in:** every price, total and tooltip in your wallet's currency (the default) or in any of the market's 39 currencies, at Steam's own exchange rate.
@@ -109,7 +118,7 @@ For Google Chrome 116 or newer. The Chrome Web Store keeps the extension up to d
 
 - **CS2 tiles:** every tile takes its rarity's colour (a Doppler takes its phase's colour) with the wear, the float and the phase or pattern in its corners, in inventories and in the trade window. Two looks: vivid or contrast.
 - **Float scale** of the five wear ranges under the selected item's picture and in the trade window's item hover.
-- **A line with the wear, float and phase** under every listing of the classic market pages.
+- **A line with the wear, float and phase**, the stickers and charms with their prices, under every listing of an item's market page.
 - **"3D View"** opens an external 3D viewer page in a Smart Trader window (or, if you choose, in a new tab), only when you click it and with only the item's inspect link. Details shows the exact float, pattern seed and phase, decoded on your computer.
 - **Prices on marketplaces (cs2.sh):** the Steam Market and five marketplaces, each with its lowest listing and highest buy order, in the item card, the trade window's hover card and an item's listing page.
 - **Doppler phases:** a Doppler or Gamma Doppler is priced at its own phase's price wherever the phase is known.
@@ -121,7 +130,7 @@ For Google Chrome 116 or newer. The Chrome Web Store keeps the extension up to d
 
 - **Item marks on the tiles:** a killstreak's tier and sheen, a glyph for each kind of spell, a crate's series, the pictures of Unusual effects and more. The TF2 tab of the settings shows every mark.
 - **Full stack:** "Full stack: one stack per Steam Market listing" (on by default) stacks the items of one market name whatever their paint, spells, parts or killstreak, and a whole stack can be sold in one go.
-- **Keys and metal:** add keys or metal to a trade by number, KEYS.LAND key prices, and the originality ✓ on genuine keys and tickets.
+- **Keys and metal:** add keys or metal to a trade by number, KEYS.LAND key prices, and the originality ✓ on genuine keys and tickets. TF2 items can also be priced in keys and refined metal.
 - **backpack.tf:** the partner's trust score and the extension's tools on backpack.tf pages, under the one consent box.
 - Tiles read Steam's "Tradable After" line too.
 
@@ -176,20 +185,20 @@ The phishing and scam protection is experimental. Every check has its own switch
 - **Inventory value** next to your wallet balance: on a click, automatically or off.
 - **Navigation panel** under Steam's menu: Inventory, Trade URLs ▾ (your saved trade links), Market, the histories, Sent Offers and Incoming Offers with their counts, and your own links.
 - **For streams and screen recordings:** blur the wallet balance, nicknames and logins, and avatars. A click on a blurred one shows it for a moment.
-- **Settings:** tabs by area, a search over every setting, a "Changed" mark and "Reset to default" on each row, and the rarely changed rows folded under "Advanced settings".
+- **Settings:** three parts (Info, Tools, Settings) with tabs by area and sections that fold, a search over every setting, a "Changed" mark and "Reset to default" on each row, and the rarely changed rows folded under "Advanced settings".
 - **Games:** a switch per game (Team Fortress 2, Counter-Strike 2, Dota 2, Steam cards, gems and booster packs, every other game). A game switched off gets nothing from Smart Trader.
-- **Settings backup:** export to a file and restore from one (settings only, never keys, trade links, consents or the licence); a restore shows every change first.
+- **Settings backup:** export to a file and restore from one (the settings and your own prices, never keys, trade links, consents or the licence); a restore shows every change first.
 - **Light theme for Steam pages** (experimental, off by default).
 - **Tips and tours** only after you ask (a blinking "?" next to the auto accept switch), and a "What's new" card after each update.
-- **AI tab:** "Download SKILL.md", a description of Smart Trader for an AI agent that works in your browser for you.
+- **AI assistant** (off by default): a chat on Steam's pages that answers questions about Smart Trader's settings and Steam trading through Anthropic's Claude, with your own Claude API key (your API account pays for it). It is turned on in two places: the extension's options (Optional services → Claude API (Anthropic)) and Smart Trader's settings (AI Agent → "AI Agent"). When you ask, it can propose a change of display settings and prepare a sale in the bulk sale's own review: nothing changes and nothing is listed without your click, and it never buys, trades or sets a price. Its answers are not financial advice. Voice input and read-aloud work only on your device. The same tab has "Download SKILL.md", a description of Smart Trader for an AI agent that works in your browser for you.
 
 ## Privacy and permissions
 
 - **No analytics, no ads, no tracking.** The developer receives none of your data. The only partner links are those of the level calculator's "Buy sets" menu: they lead to independent sites and open only on your click.
 - **What stays on your computer:** your settings, item marks, saved trade links, history summaries, price caches and your API keys (kept by the extension's background part, out of every web page's reach). "Delete all Smart Trader data" on the options page removes them.
-- **What goes to Steam:** the requests Steam's own pages make, with your own session.
+- **What goes to Steam:** requests to the same Steam endpoints its own pages use, with your own session. When a Steam Community page comes without the web token its trade, notification and security tools need, Smart Trader takes the sign-in token from your own Steam sign-in cookie in this browser (one Steam cookie, read anew each time and never stored) and uses it only in requests to Steam.
 - **Key prices:** the KEYS.LAND prices and the CS2 price lists come from the author's price service. Only which price list is wanted is sent, nothing about you or your items. A switch turns the key prices off.
-- **One consent box for every optional service:** "Use the optional third-party services and sites" on the first page (empty until you tick it), the same box as "Allow the optional services and sites" on the options page. Under it: the external price database marketdb.info, pricempire (with your own key), the public price lists of marketplaces, the public page of the KEYS.LAND Telegram channel (read when the key prices cannot be had otherwise), the pictures of TF2 Unusual effects, the reputation sites backpack.tf, SteamTrades and CSGO-Rep (they receive a trade partner's public SteamID64) and steamapis.com (with your own key, for big inventories). While the box is empty, none of them is asked, and prices come from the Steam Market and the author's price service. Unticking it gives their site access back to the browser. Your own Telegram bot is not under this box: it has its own switch (the Telegram card on the extension's options page).
+- **One consent box for every optional service:** "Use the optional third-party services and sites" on the first page (empty until you tick it), the same box as "Allow the optional services and sites" on the options page. Under it: the external price database marketdb.info, pricempire (with your own key), the public price lists of marketplaces, the public page of the KEYS.LAND Telegram channel (read when the key prices cannot be had otherwise), the pictures of TF2 Unusual effects, the reputation sites backpack.tf, SteamTrades, CSGO-Rep and SteamLadder (they receive a trade partner's public SteamID64) and steamapis.com (with your own key, for big inventories). While the box is empty, none of them is asked, and prices come from the Steam Market and the author's price service. Unticking it gives their site access back to the browser. Your own Telegram bot is not under this box: it has its own switch (the Telegram card on the extension's options page). The AI assistant is not under this box either: it has its own switch (the Claude API (Anthropic) card on the options page). Only while it is on and only when you send a message in its chat, what you typed, the conversation and what the question needs from the open page (counts, the inventory's value, at most 30 item names, values of Smart Trader's settings) go to Anthropic under your own API account; never your SteamID, session, tokens or wallet balance, unless you type them yourself.
 - **Links only on your click:** the 3D viewer, cs2.sh, Pricempire and the partner check buttons open a new tab only when you click them; nothing is sent to these sites before.
 - **The diagnostic log** is off by default and never leaves your computer unless you send the file yourself.
 - **No remote code:** all of the extension's code is in its package.

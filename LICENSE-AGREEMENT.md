@@ -1,10 +1,10 @@
 # Smart Trader License Agreement
 
-Version 2026-11-13. English, Українська, Русский: the same agreement in three languages (section 15 says which text prevails).
+Version 2026-11-25. English, Українська, Русский: the same agreement in three languages (section 15 says which text prevails).
 
 ## Smart Trader License Agreement
 
-*Version 2026-11-13*
+*Version 2026-11-25*
 
 This License Agreement (the “Agreement”) is between you and the author of Smart Trader (“we”, “us”). Please read it in full. By pressing “I agree to the License Agreement and the data notice” on the page Smart Trader shows before it starts (where a box “I have read and accept the License Agreement” is shown instead: by ticking it and pressing Accept), you agree to it. If you do not agree, press Not now (or Decline): Smart Trader then stays paused — only its looks are set and its version is noted on your device, nothing about you is read or sent — until you accept.
 
@@ -40,7 +40,7 @@ Auto accept never accepts an offer in which you give items or one with a trade h
 
 ### 7. Money, prices and selling
 
-Prices, fees, totals, price suggestions and comparisons shown by Smart Trader are estimates based on data from Steam and from third parties. They may be wrong, late or missing, and they are not financial, investment or tax advice. Bulk selling, quick sell and similar tools put items on sale only after you confirm; before confirming, check the items, the prices and the fees. Every sale or trade is between you, Steam and other users: we are not a party to it and never receive your money. We do not promise any price, profit or result.
+Prices, fees, totals, price suggestions and comparisons shown by Smart Trader are estimates based on data from Steam and from third parties. They may be wrong, late or missing, and they are not financial, investment or tax advice. Bulk selling, quick sell and similar tools put items on sale only after you confirm; before confirming, check the items, the prices and the fees. Every sale or trade is between you, Steam and other users: we are not a party to it and never receive your money. We do not promise any price, profit or result. The answers of the optional AI assistant (a chat with your own Claude API key) are not financial, investment or tax advice either: they may be wrong, and the assistant cannot sell, buy or trade for you.
 
 ### 8. Third-party services
 
@@ -97,7 +97,7 @@ Questions about this Agreement: ggggggdev@gmail.com.
 
 ## Ліцензійна угода Smart Trader
 
-*Версія 2026-11-13*
+*Версія 2026-11-25*
 
 Ця Ліцензійна угода («Угода») укладається між вами та автором Smart Trader («ми», «нас»). Прочитайте її повністю. Натиснувши «Погоджуюсь з Ліцензійною угодою та повідомленням про дані» на сторінці, яку Smart Trader показує перед початком роботи (а там, де замість цього показано поле «Я прочитав(ла) і приймаю Ліцензійну угоду», — позначивши його та натиснувши «Прийняти»), ви погоджуєтеся з нею. Якщо ви не згодні, натисніть «Не зараз» (або «Відхилити»): тоді Smart Trader залишається призупиненим — задано лише його вигляд і на вашому пристрої позначено його версію, нічого про вас не читається й не надсилається, — доки ви не приймете Угоду.
 
@@ -133,7 +133,7 @@ Smart Trader — незалежний проєкт. Він не пов’яза�
 
 ### 7. Гроші, ціни й продаж
 
-Ціни, комісії, підсумки, підказки цін і порівняння, які показує Smart Trader, є оцінками на основі даних Steam і третіх сторін. Вони можуть бути хибними, запізнілими або відсутніми й не є фінансовою, інвестиційною чи податковою порадою. Масовий продаж, швидкий продаж і подібні інструменти виставляють предмети на продаж лише після вашого підтвердження; перед підтвердженням перевірте предмети, ціни й комісії. Кожен продаж чи обмін відбувається між вами, Steam та іншими користувачами: ми не є його стороною й ніколи не отримуємо ваших грошей. Ми не обіцяємо жодної ціни, прибутку чи результату.
+Ціни, комісії, підсумки, підказки цін і порівняння, які показує Smart Trader, є оцінками на основі даних Steam і третіх сторін. Вони можуть бути хибними, запізнілими або відсутніми й не є фінансовою, інвестиційною чи податковою порадою. Масовий продаж, швидкий продаж і подібні інструменти виставляють предмети на продаж лише після вашого підтвердження; перед підтвердженням перевірте предмети, ціни й комісії. Кожен продаж чи обмін відбувається між вами, Steam та іншими користувачами: ми не є його стороною й ніколи не отримуємо ваших грошей. Ми не обіцяємо жодної ціни, прибутку чи результату. Відповіді необов’язкового AI-помічника (чат із вашим власним ключем Claude API) так само не є фінансовою, інвестиційною чи податковою порадою: вони можуть бути хибними, а помічник не може продавати, купувати чи обмінювати замість вас.
 
 ### 8. Сторонні сервіси
 
@@ -190,7 +190,7 @@ Smart Trader надається безкоштовно, «як є» і «як д
 
 ## Лицензионное соглашение Smart Trader
 
-*Версия 2026-11-13*
+*Версия 2026-11-25*
 
 Настоящее Лицензионное соглашение («Соглашение») заключается между вами и автором Smart Trader («мы», «нас»). Прочитайте его полностью. Нажав «Согласен с Лицензионным соглашением и уведомлением о данных» на странице, которую Smart Trader показывает перед началом работы (а там, где вместо этого показано поле «Я прочитал(а) и принимаю Лицензионное соглашение», — отметив его и нажав «Принять»), вы соглашаетесь с ним. Если вы не согласны, нажмите «Не сейчас» (или «Отклонить»): тогда Smart Trader остаётся приостановленным — задан лишь его внешний вид и на вашем устройстве отмечена его версия, ничего о вас не читается и не отправляется, — пока вы не примете Соглашение.
 
@@ -226,7 +226,7 @@ Smart Trader — независимый проект. Он не связан с 
 
 ### 7. Деньги, цены и продажа
 
-Цены, комиссии, итоги, подсказки цен и сравнения, которые показывает Smart Trader, являются оценками на основе данных Steam и третьих лиц. Они могут быть неверными, запоздалыми или отсутствовать и не являются финансовой, инвестиционной или налоговой консультацией. Массовая продажа, быстрая продажа и похожие инструменты выставляют предметы на продажу только после вашего подтверждения; перед подтверждением проверьте предметы, цены и комиссии. Каждая продажа или обмен происходит между вами, Steam и другими пользователями: мы не являемся их стороной и никогда не получаем ваших денег. Мы не обещаем никакой цены, прибыли или результата.
+Цены, комиссии, итоги, подсказки цен и сравнения, которые показывает Smart Trader, являются оценками на основе данных Steam и третьих лиц. Они могут быть неверными, запоздалыми или отсутствовать и не являются финансовой, инвестиционной или налоговой консультацией. Массовая продажа, быстрая продажа и похожие инструменты выставляют предметы на продажу только после вашего подтверждения; перед подтверждением проверьте предметы, цены и комиссии. Каждая продажа или обмен происходит между вами, Steam и другими пользователями: мы не являемся их стороной и никогда не получаем ваших денег. Мы не обещаем никакой цены, прибыли или результата. Ответы необязательного AI-помощника (чат с вашим собственным ключом Claude API) тоже не являются финансовой, инвестиционной или налоговой консультацией: они могут быть неверными, а помощник не может продавать, покупать или обменивать за вас.
 
 ### 8. Сторонние сервисы
 

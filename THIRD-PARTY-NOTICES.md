@@ -70,7 +70,41 @@ The GNU GPL version 3 is reproduced below.
 
 **Where the texts come from** — they were taken from the files next to the code where those existed (the `upstream/` clones and the npm packages downloaded to `vendor/raw/`, which were never in git), otherwise from the upstream projects: the scholtzm notice, the jquery-observe README ("This software is licensed under MIT", "Copyright (c) 2012 Mirza Kapetanovic"), the checkboxes.js LICENSE at the pinned commit, and the LICENSE files of the lie 3.1.1 and immediate 3.0.6 npm packages. Where an upstream gives only a copyright line and "MIT", the standard MIT text is used with that line.
 
+## Data of other authors
+
+| Data | Licence (SPDX) | Files in this repository |
+|---|---|---|
+| CSFloat's Case Hardened and Heat Treated dataset (`data/bluegem.json` of https://github.com/csfloat/extension at commit `daf021b2231cefd1a28646cfd8892bb8747c1c66`), "Copyright (c) 2026 CSFloat Inc." | MIT | `extension/data/cs2-bluegem.json` (since 1.24.9; the browser extension's package only, the userscript does not carry it): the blue and purple shares of each pattern seed, converted by `tools/pack-bluegem.js` without changing a value (the gold share left out, it is 100 % less the two; the contour counts left out). The file's own `notice` holds the full licence text, the source, the commit and the SHA-256 of the file it was made from. `src/items/cs2-bluegem.js` (Smart Trader's own code) reads it |
+
+**CSFloat dataset** — data, not code: Smart Trader holds no code of CSFloat's extension. The owner's decision of 2026-11-20 allowed this one table of another tool because its authors publish it under the MIT licence; its notice goes along with every copy (the package's file, and this file, which the package carries). The MIT text is reproduced below as published at that commit.
+
 ## Licence texts
+
+### MIT — CSFloat (the Case Hardened dataset)
+
+```text
+MIT License
+
+Copyright (c) 2026 CSFloat Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
 
 ### MIT — Steam Trade Offer Enhancer (Julia Rose)
 
